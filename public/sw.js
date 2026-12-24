@@ -1,10 +1,10 @@
-const CACHE_NAME = 'presenca-v6';
+const CACHE_NAME = 'presenca-v7';
 
 // Arquivos principais do App Shell para armazenar em cache
 const APP_SHELL = [
   '/',
   '/index.html',
-  '/css/styles.css',
+  '/css/styles.css?v=20261224',
   '/js/app.js',
   '/manifest.json',
   '/icons/icon-192.png',
