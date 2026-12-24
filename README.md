@@ -31,7 +31,3 @@ http://localhost:3000
 ## Dados e publicação
 
 O banco padrão fica em `database/banco.db`; `DB_PATH` permite escolher outro arquivo. A porta pode ser definida por `PORT`. Preserve o banco ao atualizar o sistema. As instruções de servidor ficam em [DEPLOY_VPS.md](DEPLOY_VPS.md).
-
-## Identidade visual
-
-Logo, cores, letras, sons, regras e modelo de vídeo da marca ficam em [`marca/`](marca/README.md) (comece por `marca/README.md` e `marca/guia.png`). É material de criação: não faz parte do site e não entra na publicação. Vídeos prontos não são versionados.
