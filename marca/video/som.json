@@ -1,0 +1,14 @@
+{
+  "duracao": 6.0,
+  "trilha": { "arquivo": "sons/musica-6s.m4a", "entrada": 0.02, "saida": 0.25 },
+  "eventos": [
+    { "t": 0.62, "som": "pop", "volume": -4 },
+    { "t": 0.874, "som": "pop", "volume": -4 },
+    { "t": 1.128, "som": "pop", "volume": -4 },
+    { "t": 1.382, "som": "pop", "volume": -4 },
+    { "t": 2.03, "som": "pop", "volume": -2 },
+    { "t": 2.3, "som": "swish", "volume": -8 },
+    { "t": 4.07, "som": "pop", "volume": -1 },
+    { "t": 4.25, "som": "swish", "volume": -7 }
+  ]
+}

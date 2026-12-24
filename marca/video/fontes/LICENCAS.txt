@@ -1,0 +1,5 @@
+Letras livres, sob a SIL Open Font License 1.1 (texto completo em https://openfontlicense.org).
+Arquivos com o conjunto latino, como distribuídos pelo Google Fonts.
+
+Plus Jakarta Sans: Copyright The Plus Jakarta Sans Project Authors (github.com/tokotype/PlusJakartaSans)
+DM Sans: Copyright The DM Sans Project Authors (github.com/googlefonts/dm-fonts)
