@@ -2,12 +2,6 @@
 
 ![Resumo de faltas e aulas da semana no Controle de Faltas](docs/images/painel.png)
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="docs/images/materias.png" alt="Matérias do Controle de Faltas com o limite de faltas de cada uma" width="100%"><br>Quanto ainda dá para faltar em cada matéria.</td>
-  </tr>
-</table>
-
 Captura da aplicação local com estudante e disciplinas fictícios.
 
 
